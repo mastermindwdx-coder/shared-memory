@@ -1,0 +1,4 @@
+interface:
+  display_name: "共享记忆"
+  short_description: "让不同助手在同一文件夹里共享个人偏好，按项目交接决定、理由和下一步"
+  default_prompt: "请用 $shared-memory 接手当前项目，告诉我上次定了什么、为什么和接下来该做什么。"
